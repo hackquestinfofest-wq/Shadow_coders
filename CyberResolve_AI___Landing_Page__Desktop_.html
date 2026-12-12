@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberResolve AI — Connecting Crimes. Accelerating Justice.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="03fefee96620c2a3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F8F9FB',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F0F1F3',
+        'primary': '#141414',
+        'on-primary': '#FFFFFF',
+        'on-surface': '#171717',
+        'secondary-text': '#6B7280',
+        'accent': '#3045FF',
+        'on-accent': '#FFFFFF',
+        'accent-light': '#EEF1FF',
+        'on-accent-light': '#141414',
+        'border': '#E5E7EB',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-light': '#ECFDF5',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-light': '#FFFBEB',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-light': '#FEF2F2',
+        'dark-canvas': '#000000',
+        'dark-card': '#121212',
+        'dark-border': '#262626',
+        'dark-on-card': '#FFFFFF',
+        'dark-muted': '#9CA3AF',
+        'dark-primary': '#EDEDED',
+        'dark-on-primary': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .bg-dotted-grid {
+      background-image: radial-gradient(#D1D5DB 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-geo-grid {
+      background-image: linear-gradient(to right, #E5E7EB 1px, transparent 1px), linear-gradient(to bottom, #E5E7EB 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-dotted-grid">
+
+    <!-- Floating White Navigation Bar -->
+    <header class="sticky top-4 z-40 px-gutter-lg">
+      <div class="max-w-6xl mx-auto bg-surface border border-border rounded-lg shadow-sm px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="7" fill="#141414"></rect>
+            <path d="M14 6L20 9V14.5C20 18.2 17.4 21.4 14 22.5C10.6 21.4 8 18.2 8 14.5V9L14 6Z" stroke="#FFFFFF" stroke-width="1.6"></path>
+            <circle cx="14" cy="14" r="2.2" fill="#3045FF"></circle>
+          </svg>
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">CyberResolve AI</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-surface hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#platform" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Platform</a>
+          <a href="#features" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Features</a>
+          <a href="#awareness" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Cyber Awareness</a>
+          <a href="#workflow" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">How It Works</a>
+          <a href="#security" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Security</a>
+          <a href="#about" class="font-label text-label-lg text-secondary-text hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../auth-desktop/AuthPortal.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-4 py-2 rounded bg-surface text-on-surface border border-border font-label text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sign In</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-6xl mx-auto px-gutter-lg pt-14 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-surface border border-border">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Intelligent Cybercrime Investigation and Prevention</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Connecting Crimes. Accelerating Justice.
+            </h1>
+
+            <p class="font-body text-body-lg text-secondary-text max-w-prose text-pretty" data-design-text-token="body-lg">
+              Report cybercrime through intelligent voice assistance, identify complaint errors, recognize emerging cyber threats and help cybersecurity teams investigate connected fraud cases.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="../auth-desktop/AuthPortal.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Report Cybercrime</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#awareness" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-surface text-on-surface border border-border font-label text-label-lg hover:bg-surface-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Cyber Awareness</span>
+              </a>
+            </div>
+
+            <div class="flex items-center gap-gutter-md pt-gutter-xs">
+              <a href="../auth-desktop/AuthPortal.html?role=team" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent hover:underline" data-design-text-token="label-lg">
+                <span>Cybersecurity Team Login</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Report. Protect. Connect. Investigate. Resolve.</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Floating Dashboard Composition -->
+          <div class="lg:col-span-6 relative">
+            <div class="bg-surface border border-border rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <!-- Top bar of floating composition -->
+              <div class="flex items-center justify-between border-b border-border pb-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">hub</span>
+                  <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Fraud DNA &amp; Investigation Overview</span>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-accent-light text-accent font-label text-label-md" data-design-text-token="label-md">Prototype Preview</span>
+              </div>
+
+              <!-- Fraud DNA Network SVG -->
+              <div class="bg-background border border-border rounded-md p-gutter-md">
+                <div class="flex items-center justify-between mb-gutter-sm">
+                  <span class="font-label text-label-md text-secondary-text" data-design-text-token="label-md">Shared Identifier Link — Interactive Graph</span>
+                  <span class="font-mono text-mono-sm text-accent" data-design-text-token="mono-sm">UPI: helpdesk.pay@okaxis</span>
+                </div>
+                <svg viewBox="0 0 460 150" class="w-full h-36" role="img" aria-label="Fraud DNA network linking three demonstration complaints to one shared UPI identifier">
+                  <!-- Connecting lines -->
+                  <line x1="85" y1="40" x2="230" y2="75" stroke="#3045FF" stroke-width="2"></line>
+                  <line x1="85" y1="115" x2="230" y2="75" stroke="#3045FF" stroke-width="2"></line>
+                  <line x1="375" y1="45" x2="230" y2="75" stroke="#3045FF" stroke-width="2" stroke-dasharray="5 4"></line>
+                  <line x1="375" y1="115" x2="230" y2="75" stroke="#D1D5DB" stroke-width="1.5" stroke-dasharray="4 4"></line>
+
+                  <!-- Complaint Nodes -->
+                  <g class="cursor-pointer">
+                    <rect x="18" y="22" width="120" height="36" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="1.2"></rect>
+                    <text x="78" y="44" text-anchor="middle" fill="#171717" font-size="11" font-family="Inter, sans-serif" font-weight="600">Case #CR-1042</text>
+                  </g>
+                  <g class="cursor-pointer">
+                    <rect x="18" y="96" width="120" height="36" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="1.2"></rect>
+                    <text x="78" y="118" text-anchor="middle" fill="#171717" font-size="11" font-family="Inter, sans-serif" font-weight="600">Case #CR-1058</text>
+                  </g>
+
+                  <!-- Central Shared Identifier -->
+                  <g>
+                    <rect x="172" y="54" width="116" height="42" rx="10" fill="#EEF1FF" stroke="#3045FF" stroke-width="1.6"></rect>
+                    <text x="230" y="73" text-anchor="middle" fill="#141414" font-size="10" font-family="Inter, sans-serif" font-weight="600">Shared UPI ID</text>
+                    <text x="230" y="87" text-anchor="middle" fill="#3045FF" font-size="10" font-family="Source Code Pro, monospace">3 Linked Cases</text>
+                  </g>
+
+                  <!-- Right Nodes -->
+                  <g>
+                    <rect x="322" y="26" width="122" height="36" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"></rect>
+                    <text x="383" y="48" text-anchor="middle" fill="#171717" font-size="11" font-family="Inter, sans-serif" font-weight="500">Case #CR-1061</text>
+                  </g>
+                  <g>
+                    <rect x="322" y="96" width="122" height="36" rx="8" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"></rect>
+                    <text x="383" y="118" text-anchor="middle" fill="#6B7280" font-size="11" font-family="Inter, sans-serif" font-weight="500">+91 98200 ••142</text>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- 2x2 Mini Floating Cards inside Composition -->
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <!-- Transaction Error Detection -->
+                <div class="bg-background border border-border rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Transaction Check</span>
+                    <span class="material-symbols-outlined text-error text-title-md" aria-hidden="true">error</span>
+                  </div>
+                  <p class="font-mono text-mono-sm text-secondary-text" data-design-text-token="mono-sm">Typed: 12345678901<span class="text-error font-semibold underline">3</span></p>
+                  <p class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">Receipt: 12345678901<span class="text-success font-semibold">2</span></p>
+                </div>
+
+                <!-- Digital Evidence Integrity -->
+                <div class="bg-background border border-border rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Evidence Integrity</span>
+                    <span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">verified_user</span>
+                  </div>
+                  <p class="font-mono text-mono-sm text-secondary-text" data-design-text-token="mono-sm">SHA-256: 9f8a...41c2</p>
+                  <p class="font-label text-label-md text-success" data-design-text-token="label-md">Hash Verified (Demo)</p>
+                </div>
+
+                <!-- AI Complaint Assistant -->
+                <div class="bg-background border border-border rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">AI Voice Assistant</span>
+                    <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">mic</span>
+                  </div>
+                  <p class="font-body text-label-md text-secondary-text" data-design-text-token="label-md">&#34;UPI refund scam reported in English &amp; Hindi.&#34;</p>
+                </div>
+
+                <!-- Case Resolution Progress -->
+                <div class="bg-background border border-border rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Awareness Alert</span>
+                    <span class="material-symbols-outlined text-on-warning text-title-md" aria-hidden="true">campaign</span>
+                  </div>
+                  <p class="font-body text-label-md text-secondary-text" data-design-text-token="label-md">Fake Traffic Challan — Demo Alert</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Platform Features -->
+      <section id="platform" class="bg-surface border-y border-border py-16">
+        <div class="max-w-6xl mx-auto px-gutter-lg">
+          <div class="max-w-2xl mb-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-accent" data-design-text-token="label-md">Core Platform Capabilities</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Built for Citizens and Cybersecurity Teams</h2>
+            <p class="font-body text-body-lg text-secondary-text" data-design-text-token="body-lg">
+              Two dedicated workspaces — an accessible reporting and awareness portal for citizens, and an analytical investigation command center for cybersecurity personnel.
+            </p>
+          </div>
+
+          <div id="features" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="bg-background border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-accent text-headline-lg" aria-hidden="true">record_voice_over</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Voice-Enabled AI Intake</h3>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+                Guided conversational and voice-assisted complaint intake with live transcript review in English, Hindi, Marathi, and Konkani.
+              </p>
+            </article>
+
+            <article class="bg-background border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-accent text-headline-lg" aria-hidden="true">fact_check</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Transaction Error Detection</h3>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+                Compares user-entered transaction IDs, dates, and amounts against uploaded receipts before submission.
+              </p>
+            </article>
+
+            <article class="bg-background border border-border rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+              <span class="material-symbols-outlined text-accent text-headline-lg" aria-hidden="true">hub</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Fraud DNA Network Engine</h3>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+                Connects related complaints across shared phone numbers, UPI IDs, URLs, and transaction references for investigator review.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cyber Awareness Preview & Investigation Workflow -->
+      <section id="awareness" class="max-w-6xl mx-auto px-gutter-lg py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Cyber Awareness Preview -->
+          <div class="bg-surface border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="px-2.5 py-1 rounded-full bg-accent-light text-accent font-label text-label-md self-start" data-design-text-token="label-md">Non-AI Preventive Education</span>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Stay Informed. Stay Cyber Safe.</h2>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+                Designed for adults aged 40–60 with plain-spoken scam guides, interactive fake message checks, daily safety tips, and one-tap 1930 emergency assistance.
+              </p>
+            </div>
+            <div class="bg-background border border-border rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Today&#39;s Cyber Safety Tip</span>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">&#34;Never enter your UPI PIN to receive money. A PIN is only required when money leaves your account.&#34;</p>
+            </div>
+            <div>
+              <a href="../auth-desktop/AuthPortal.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-accent hover:underline" data-design-text-token="label-lg">
+                <span>Open Cyber Awareness in User Portal</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Investigation Workflow -->
+          <div id="workflow" class="bg-surface border border-border rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="px-2.5 py-1 rounded-full bg-surface-subtle text-on-surface font-label text-label-md self-start" data-design-text-token="label-md">Investigation Workflow</span>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">From Citizen Report to Public Alert</h2>
+              <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+                A transparent five-stage lifecycle keeps citizens informed while empowering cybersecurity teams to spot emerging patterns.
+              </p>
+            </div>
+            <ol class="grid grid-cols-1 gap-gutter-sm">
+              <li class="flex items-center gap-gutter-sm p-2.5 rounded bg-background border border-border">
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">1</span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Guided AI or Manual Complaint Submission</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm p-2.5 rounded bg-background border border-border">
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">2</span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Evidence Hashing &amp; Receipt Cross-Check</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm p-2.5 rounded bg-background border border-border">
+                <span class="w-6 h-6 rounded-full bg-accent text-on-accent flex items-center justify-center font-label text-label-md">3</span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Fraud DNA Linking &amp; Investigator Review</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm p-2.5 rounded bg-background border border-border">
+                <span class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">4</span>
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Verified Public Awareness Alert Publication</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Security & Privacy + FAQ -->
+      <section id="security" class="bg-surface border-t border-border py-16">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-accent" data-design-text-token="label-md">Security &amp; Privacy Architecture</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Designed for Least-Privilege Access</h2>
+            <p class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">
+              Built for future Role-Based Access Control, Row-Level Security, private evidence storage, and mandatory MFA for cybersecurity personnel.
+            </p>
+            <div class="p-gutter-md rounded-md bg-warning-light border border-border">
+              <p class="font-label text-label-md text-on-warning" data-design-text-token="label-md">
+                Hackathon Prototype Notice: CyberResolve AI is a demonstration frontend prototype, not an official government reporting portal or police FIR system. For real cybercrime in India, call 1930 or visit cybercrime.gov.in.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm" id="faq-list">
+            <h3 class="font-headline text-title-lg text-on-surface mb-gutter-xs" data-design-text-token="title-lg">Frequently Asked Questions</h3>
+
+            <div class="border border-border rounded-md bg-background">
+              <button type="button" onclick="toggleFaq(0)" class="w-full px-gutter-md py-3.5 text-left flex items-center justify-between gap-gutter-md font-label text-label-lg text-on-surface">
+                <span data-design-text-token="label-lg">Is CyberResolve AI an official government portal?</span>
+                <span class="material-symbols-outlined text-secondary-text" id="faq-icon-0">expand_more</span>
+              </button>
+              <div id="faq-body-0" class="px-gutter-md pb-gutter-md font-body text-body-md text-secondary-text">
+                No. CyberResolve AI is a hackathon prototype demonstrating intelligent cybercrime intake, transaction error checks, and investigator network analysis. Always use 1930 or cybercrime.gov.in for real incidents.
+              </div>
+            </div>
+
+            <div class="border border-border rounded-md bg-background">
+              <button type="button" onclick="toggleFaq(1)" class="w-full px-gutter-md py-3.5 text-left flex items-center justify-between gap-gutter-md font-label text-label-lg text-on-surface">
+                <span data-design-text-token="label-lg">Does the Cyber Awareness module use AI?</span>
+                <span class="material-symbols-outlined text-secondary-text" id="faq-icon-1">expand_more</span>
+              </button>
+              <div id="faq-body-1" hidden class="px-gutter-md pb-gutter-md font-body text-body-md text-secondary-text">
+                No. All scam guides, quizzes, fake message demonstrations, and daily safety tips use deterministic, human-verified educational content without AI or LLMs.
+              </div>
+            </div>
+
+            <div class="border border-border rounded-md bg-background">
+              <button type="button" onclick="toggleFaq(2)" class="w-full px-gutter-md py-3.5 text-left flex items-center justify-between gap-gutter-md font-label text-label-lg text-on-surface">
+                <span data-design-text-token="label-lg">Who can register for an account?</span>
+                <span class="material-symbols-outlined text-secondary-text" id="faq-icon-2">expand_more</span>
+              </button>
+              <div id="faq-body-2" hidden class="px-gutter-md pb-gutter-md font-body text-body-md text-secondary-text">
+                Public registration is only available for Citizens/Users. Cybersecurity Team access is restricted to invited, authorized personnel with mandatory MFA verification.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about" class="bg-surface border-t border-border py-10">
+      <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">CyberResolve AI</span>
+          <span class="font-body text-body-md text-secondary-text" data-design-text-token="body-md">Report. Protect. Connect. Investigate. Resolve. — Hackathon Prototype</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:1930" class="font-label text-label-md text-on-surface hover:text-accent" data-design-text-token="label-md">Helpline: 1930</a>
+          <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-accent" data-design-text-token="label-md">Official Portal: cybercrime.gov.in</a>
+          <a href="../auth-desktop/AuthPortal.html" class="font-label text-label-md text-accent hover:underline" data-design-text-token="label-md">Sign In</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleFaq(idx) {
+      const body = document.getElementById('faq-body-' + idx);
+      const icon = document.getElementById('faq-icon-' + idx);
+      if (!body) return;
+      const isHidden = body.hasAttribute('hidden');
+      if (isHidden) {
+        body.removeAttribute('hidden');
+        if (icon) icon.textContent = 'expand_less';
+      } else {
+        body.setAttribute('hidden', '');
+        if (icon) icon.textContent = 'expand_more';
+      }
+    }
+  </script>
+
+
+</body></html>

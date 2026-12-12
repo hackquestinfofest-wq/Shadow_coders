@@ -1,0 +1,283 @@
+{
+  "brand": {
+    "badge": "CyberResolve Shield · Non-AI Preventive Toolkit",
+    "title": "CyberResolve Shield",
+    "tagline": "Check Before You Click. Verify Before You Pay.",
+    "subtitle": "Practical safety checks for families and adults aged 40–60. Everything here runs locally with predefined rules and demonstration data — zero AI guesswork.",
+    "backToHome": "Back to Home",
+    "languageLabel": "Language",
+    "fallbackNotice": "English fallback active for untranslated items.",
+    "emergencyBannerBtn": "I Think I Am Being Scammed",
+    "call1930": "Call 1930 Helpline"
+  },
+  "tabs": {
+    "check": "1. Check Before You Pay",
+    "alerts": "2. Community Alerts",
+    "guardian": "3. Guardian Mode",
+    "learn": "4. Learn & Practice",
+    "emergency": "5. Emergency Help"
+  },
+  "workspace": {
+    "heading": "Check Before You Pay",
+    "subheading": "Pick a quick check below before scanning a QR code, replying to an urgent SMS, or paying an unfamiliar website.",
+    "tools": {
+      "qrTitle": "UPI QR Safety Scanner",
+      "qrDesc": "Inspect a QR code, uploaded screenshot, payment link, or UPI ID before opening your payment app.",
+      "qrBtn": "Open QR Scanner",
+      "upiTitle": "UPI ID Checker",
+      "upiDesc": "Look up a recipient UPI ID in our community demonstration reports before transferring money.",
+      "upiBtn": "Check UPI ID",
+      "messageTitle": "Suspicious Message Checker",
+      "messageDesc": "Check WhatsApp, SMS, or email messages for fear tactics, fake urgency, OTP traps, or APK links.",
+      "messageBtn": "Check Message",
+      "websiteTitle": "Suspicious Website Checker",
+      "websiteDesc": "Inspect unfamiliar links and domain warnings safely without opening the website.",
+      "websiteBtn": "Check Website Link"
+    }
+  },
+  "scanner": {
+    "title": "UPI QR Safety Scanner",
+    "subtitle": "Decode QR codes, screenshots, UPI links, or UPI IDs locally in your browser without opening any payment app.",
+    "cameraPreviewLabel": "Camera Preview",
+    "permissionHint": "When starting the camera, click 'Allow' in your browser prompt and hold the QR code steady inside the frame.",
+    "startCamera": "Scan QR via Camera",
+    "stopCamera": "Stop Camera",
+    "uploadImage": "Upload QR Image or Screenshot",
+    "pasteLabel": "Paste Payment Link (e.g. upi://pay?pa=...)",
+    "pasteBtn": "Check Link",
+    "manualLabel": "Or Enter UPI ID Manually (e.g. demo@bank)",
+    "manualBtn": "Check UPI ID",
+    "loadSample": "Load Sample Scam QR Link",
+    "reset": "Reset",
+    "statusIdle": "Ready to scan a QR code, upload an image/screenshot, or paste a UPI link.",
+    "statusStarting": "Starting camera — please allow camera permission if prompted...",
+    "statusScanning": "Camera active. Point at a QR code to inspect it safely.",
+    "statusDecodingFile": "Decoding uploaded image locally in your browser...",
+    "statusStopped": "Camera stopped safely.",
+    "errorCameraDenied": "Camera permission was denied. You can still upload a QR screenshot, paste a payment link, or enter a UPI ID below.",
+    "errorNoCamera": "No camera was found on this device. Please upload a QR image or paste the UPI ID.",
+    "errorCameraBusy": "Camera appears busy in another app or tab. Close other video apps or upload a QR image below.",
+    "errorCameraGeneric": "Could not start the camera here. Try uploading a QR screenshot or entering the link below.",
+    "errorUnsupportedFile": "Unsupported file type. Please choose a PNG, JPG, WebP, or GIF image.",
+    "errorUnreadableQr": "No readable QR code was found in that image. Try a clearer screenshot or type the UPI ID manually.",
+    "errorEmpty": "Please scan a QR code, paste a UPI payment link, or enter a UPI ID first.",
+    "errorMissingPa": "This UPI link does not contain a recipient UPI ID (pa parameter).",
+    "errorInvalidPa": "The recipient UPI ID (pa parameter) inside this payment link has an invalid format.",
+    "errorInvalidManualUpi": "Enter a valid UPI ID such as name@bank (or paste a full upi://pay?... or https://... link).",
+    "errorInvalidAmount": "This payment link contains a negative or invalid requested amount. Do not authorize this request.",
+    "errorInvalidCurrency": "This payment link contains an invalid currency code.",
+    "errorDuplicateParams": "This payment link contains duplicate query parameters, which scammers use to hide the real recipient or amount.",
+    "errorUnsupportedScheme": "Unsupported or non-standard payment/app scheme detected. For your safety, CyberResolve Shield will not open or follow it.",
+    "errorInvalidUrl": "This link appears malformed and is not a valid HTTP or HTTPS web address.",
+    "errorInvalidQrContent": "This QR code contains unreadable or unsafe control characters and cannot be processed safely.",
+    "errorProhibitedPayload": "Warning! This QR payload contains executable, script, or prohibited instructions and has been blocked.",
+    "errorInvalidUpiLink": "Could not read this UPI payment link. Check that it is formatted cleanly.",
+    "errorNonUpiUrl": "This QR code contains a website link rather than a UPI payment request. It has NOT been opened.",
+    "infoPlainText": "This QR code contains plain text (not a payment link or website URL). Inspect it carefully before acting.",
+    "errorNotUpi": "This QR code does not contain a UPI payment request. Always verify unfamiliar QR codes before acting.",
+    "inputKinds": {
+      "upi_qr": "UPI Payment QR",
+      "website_qr": "Website QR Code",
+      "upi_link": "UPI Payment Link",
+      "manual_upi": "Manually Entered UPI ID",
+      "http_url": "HTTP / HTTPS Link",
+      "plain_text": "Plain Text QR",
+      "dangerous_payload": "Prohibited / Dangerous QR Payload",
+      "invalid": "Invalid or Unsupported Input"
+    },
+    "resultHeading": "Payment Request Detected",
+    "recipientLabel": "Recipient",
+    "unverifiedNameNote": "Unverified name from QR code",
+    "upiIdLabel": "UPI ID",
+    "amountLabel": "Requested amount",
+    "amountNotSpecified": "Amount not specified.",
+    "currencyLabel": "Currency",
+    "noteLabel": "Transaction note",
+    "refLabel": "Transaction reference",
+    "paymentTypeLabel": "Payment type",
+    "paymentTypeSending": "Sending money.",
+    "warningDeduct": "Authorizing this payment may deduct money from your bank account.",
+    "warningPin": "You do not need to enter your UPI PIN to receive money.",
+    "warningSafeScan": "Scanning alone does not deduct money. CyberResolve Shield cannot verify bank account ownership or block payments in external UPI apps.",
+    "actionCancelSafe": "Cancel and Stay Safe",
+    "actionCheckReports": "Check Recipient Reports",
+    "actionAskGuardian": "Ask My Guardian",
+    "actionReportSuspicious": "Report Suspicious QR",
+    "actionScanAnother": "Scan Another QR",
+    "cancelledNotice": "Stay safe! No payment was made and the QR data has been cleared."
+  },
+  "registry": {
+    "title": "Community Scam Registry (Demo Data)",
+    "subtitle": "Search fictional demonstration reports by UPI ID, phone number, website address, or email address.",
+    "demoBadge": "Fictional Demonstration Dataset — Not Official Police Records",
+    "typeUpi": "UPI ID",
+    "typePhone": "Phone Number",
+    "typeWebsite": "Website Address",
+    "typeEmail": "Email Address",
+    "searchPlaceholder": "Enter UPI ID (try demo@bank), phone, domain, or email...",
+    "searchBtn": "Search Registry",
+    "clearBtn": "Clear Search",
+    "loading": "Checking demonstration registry...",
+    "matchNotice": "Matching community reports were found. Independently verify the recipient before making a payment.",
+    "noMatchNotice": "No matching reports were found in our demonstration dataset. No matching reports does NOT guarantee safety — always verify unfamiliar recipients independently.",
+    "unableNotice": "Unable to verify this identifier against the Community Scam Registry right now. Never assume an unverified recipient is safe.",
+    "combinedLoss": "Combined reported loss",
+    "reportCount": "Matching reports",
+    "locations": "Reported locations",
+    "categories": "Scam categories",
+    "lastReported": "Last reported date",
+    "statusLabel": "Status",
+    "badges": {
+      "No Known Reports": "No Known Reports — No matching reports found",
+      "Caution": "Community Reports Found — Caution (Unverified reports exist)",
+      "Elevated Concern": "Elevated Concern — Reviewed fraud pattern",
+      "Official Warning": "Official Warning — Supported by a verified official source",
+      "Unable to Verify": "Unable to Verify — Registry verification unavailable"
+    },
+    "validation": {
+      "empty": "Please enter a UPI ID, phone number, website, or email to search.",
+      "invalidUpi": "Enter a valid UPI ID such as name@bank.",
+      "invalidPhone": "Enter a valid 10 to 13 digit phone number.",
+      "invalidWebsite": "Enter a valid domain or web address such as example.com.",
+      "invalidEmail": "Enter a valid email address such as name@example.com."
+    }
+  },
+  "messageChecker": {
+    "title": "Is This Message Suspicious?",
+    "subtitle": "Paste a WhatsApp text, SMS, email, or payment request to check for common scam patterns locally in your browser.",
+    "localNote": "Checked locally in your browser — private messages are never transmitted externally. Rule-based checking cannot guarantee whether a message is genuine.",
+    "checkBtn": "Check Message",
+    "clearBtn": "Clear",
+    "exampleBtn": "Load Electricity APK Example",
+    "status": {
+      "none": "No obvious warning signs detected.",
+      "some": "Some warning signs detected.",
+      "multiple": "Multiple warning signs detected.",
+      "unable": "Unable to check message."
+    },
+    "action": {
+      "electricityApk": "Do not install the application. Contact your electricity provider through its official contact information.",
+      "apk": "Do not install any application from this message. Delete it and verify through official channels.",
+      "multiple": "Do not reply, click links, install files, or send money. Verify independently via official helplines.",
+      "some": "Pause and verify this request independently using official websites or printed customer care numbers.",
+      "none": "No common scam rules matched, but rule-based checks cannot guarantee a message is genuine. Never share OTPs or UPI PINs.",
+      "unable": "Paste a message with at least a few words so it can be checked."
+    },
+    "rules": {
+      "electricityThreat": {
+        "title": "Threatening language — Creates fear.",
+        "explanation": "Threatens electricity disconnection unless you act right away. Utility boards do not ask you to install apps from SMS."
+      },
+      "arrestThreat": {
+        "title": "Threatening authority claim — Creates fear.",
+        "explanation": "Threatens arrest or legal action. Police never conduct 'Digital Arrest' over video calls."
+      },
+      "accountSuspension": {
+        "title": "Account suspension threat — Creates panic.",
+        "explanation": "Warns that your bank account, SIM, or KYC will be blocked today."
+      },
+      "artificialUrgency": {
+        "title": "Urgent deadline — Pressures you to act quickly.",
+        "explanation": "Uses urgent deadlines ('tonight', 'immediately', 'within minutes') to stop you from verifying."
+      },
+      "unknownApk": {
+        "title": "Unknown application — Could be dangerous.",
+        "explanation": "Mentions installing an APK or attached application that could read OTPs or control your phone."
+      },
+      "remoteAccess": {
+        "title": "Remote-access app request — Gives full phone control.",
+        "explanation": "Asks you to install AnyDesk, TeamViewer, or QuickSupport so strangers can view your screen."
+      },
+      "upiPinReceive": {
+        "title": "UPI PIN trap — PIN is never needed to receive money.",
+        "explanation": "Claims you must enter a UPI PIN or scan a QR code to receive a refund or prize."
+      },
+      "otpRequest": {
+        "title": "Requests sensitive OTP — Never share OTPs.",
+        "explanation": "Asks you to share or submit an OTP. Genuine staff never ask for your OTP."
+      },
+      "passwordRequest": {
+        "title": "Requests password or card CVV — High risk.",
+        "explanation": "Asks for confidential banking passwords, PINs, or CVV numbers."
+      },
+      "unrealisticInvestment": {
+        "title": "Unrealistic investment return — Common scam sign.",
+        "explanation": "Promises guaranteed daily profits or doubled money."
+      },
+      "advancePayment": {
+        "title": "Advance payment demand — Verify before paying.",
+        "explanation": "Demands upfront registration, tax, or processing fees to claim money or jobs."
+      },
+      "refundInstruction": {
+        "title": "Suspicious refund instruction — Could deduct money.",
+        "explanation": "Asks you to approve payment steps or call mobile numbers to get a refund."
+      },
+      "misleadingUrl": {
+        "title": "Suspicious or shortened link — Check carefully.",
+        "explanation": "Includes shortened, unencrypted http://, or lookalike links instead of verified domains."
+      }
+    }
+  },
+  "websiteChecker": {
+    "title": "Check a Suspicious Link",
+    "subtitle": "Paste a website address to inspect its domain structure and match against demonstration reports without opening it.",
+    "neverOpenNote": "Submitted links are never opened, fetched, or downloaded, and are kept non-clickable. HTTPS does not guarantee a website is safe, and this check does not perform malware scanning.",
+    "invalidFormat": "Please enter a valid web link (for example: https://example.com) so its domain can be checked.",
+    "enteredLabel": "Entered address (non-clickable)",
+    "domainLabel": "Extracted domain",
+    "checkBtn": "Check Link",
+    "clearBtn": "Clear",
+    "recommendations": {
+      "verifyFormat": "Check the spelling of the website address carefully.",
+      "neverClickUnknown": "Do not tap unfamiliar links received via SMS or WhatsApp.",
+      "neverOpenUncertain": "Do not open this link if you are unsure who owns the website.",
+      "httpsNotSafe": "Even if an address starts with https://, scam websites can still use HTTPS.",
+      "typeOfficialAddress": "Type official bank, utility, or .gov.in website addresses directly into your browser."
+    }
+  },
+  "guardian": {
+    "title": "Guardian Mode (Family Safety Assistance)",
+    "subtitle": "Allow a trusted family member to review suspicious payment requests before you decide. Uses demonstration accounts until backend sync is added.",
+    "cannotBlockDisclaimer": "Important: Guardian Mode provides simulated family safety alerts and cannot block or cancel real payments inside PhonePe, Google Pay, or other UPI apps.",
+    "setupTab": "My Guardian Setup",
+    "viewTab": "Guardian View (Demo)",
+    "toggleLabel": "Enable Guardian Mode",
+    "addTitle": "Add Trusted Family Member (Demo)",
+    "askBtn": "Ask My Guardian",
+    "coolingTitle": "Take a 10-Second Safety Pause",
+    "coolingDesc": "Scammers rush you so you don't have time to double-check. Take a calm pause or dismiss anytime.",
+    "coolingDismiss": "Dismiss / Continue Anyway",
+    "coolingProceed": "Send Simulated Request to Guardian"
+  },
+  "alerts": {
+    "goaTitle": "Goa Community Cybercrime Alerts",
+    "demoBanner": "Demonstration Alert — Not an Official Warning",
+    "empty": "No demonstration alerts match the selected category and location filters.",
+    "loading": "Loading Goa demonstration alerts...",
+    "error": "Unable to load community alerts right now. Please try again."
+  },
+  "learn": {
+    "title": "Learn & Practice",
+    "dailyTipTitle": "Today's Cyber Safety Tip",
+    "simulatorTitle": "Can You Spot the Scam?",
+    "fakeDemoBadge": "Educational Simulation — Not a Real Message",
+    "videoUnavailableBadge": "Video Asset Unavailable — Interactive Text Lesson Provided"
+  },
+  "emergency": {
+    "title": "Emergency Help — Immediate Steps",
+    "urgentNotice": "Act calmly and immediately. No quiz, timer, or approval is required to access emergency help.",
+    "steps": [
+      "Stop communicating with the suspected fraudster.",
+      "Do not transfer any more money.",
+      "Never share your passwords, OTP or UPI PIN.",
+      "Contact your bank immediately through an official channel if money has been transferred.",
+      "Save screenshots, messages and transaction details.",
+      "Call 1930 to report financial cyber fraud."
+    ],
+    "call1930": "Call 1930 Now",
+    "reportInternal": "File Website Complaint (CyberResolve Prototype)",
+    "visitOfficial": "Visit Official Portal (cybercrime.gov.in)",
+    "askGuardian": "Request Guardian Assistance",
+    "distinctionNotice": "Note: Filing a complaint inside CyberResolve AI is a hackathon demonstration record only. For real cybercrime and police FIR / bank freeze action in India, call 1930 and submit an official report at cybercrime.gov.in."
+  }
+}

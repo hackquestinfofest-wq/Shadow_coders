@@ -1,0 +1,6 @@
+{
+  "name": "CyberResolve AI",
+  "description": "Intelligent cybercrime complaint intake, transaction verification, preventive cyber awareness, and Fraud DNA investigation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

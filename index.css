@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F8F9FB;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F0F1F3;
+  --color-primary: #141414;
+  --color-on-primary: #FFFFFF;
+  --color-on-surface: #171717;
+  --color-secondary-text: #6B7280;
+  --color-accent: #3045FF;
+  --color-on-accent: #FFFFFF;
+  --color-accent-light: #EEF1FF;
+  --color-on-accent-light: #141414;
+  --color-border: #E5E7EB;
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-light: #ECFDF5;
+  --color-warning: #D97706;
+  --color-on-warning: #2A2A2A;
+  --color-warning-light: #FFFBEB;
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+  --color-error-light: #FEF2F2;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.bg-dotted-grid {
+  background-image: radial-gradient(#D1D5DB 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.bg-geo-grid {
+  background-image: linear-gradient(to right, #E5E7EB 1px, transparent 1px), linear-gradient(to bottom, #E5E7EB 1px, transparent 1px);
+  background-size: 48px 48px;
+}
